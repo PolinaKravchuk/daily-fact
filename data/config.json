@@ -1,0 +1,9 @@
+{
+  "initialCount": 4,
+  "news": {
+    "source": "BBC World",
+    "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+    "proxyUrl": "https://api.rss2json.com/v1/api.json",
+    "limit": 3
+  }
+}

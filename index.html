@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Daily Fact</title>
+<link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+
+<header>
+  <h1>Today's Fact</h1>
+  <p class="date" id="date"></p>
+</header>
+
+<section>
+  <h2>World news</h2>
+  <div class="news-list" id="news">Loading…</div>
+</section>
+
+<section>
+  <h2>Daily facts</h2>
+  <div class="grid" id="facts"></div>
+  <div class="more-wrap">
+    <button class="more-btn" id="more-btn" type="button">
+      Show one more<span class="more-count" id="more-count"></span>
+    </button>
+  </div>
+</section>
+
+<footer>One fact per category. New set tomorrow.</footer>
+
+<script type="module" src="./scripts/main.js"></script>
+
+</body>
+</html>
